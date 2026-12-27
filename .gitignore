@@ -1,0 +1,10 @@
+build/
+dist/
+src/assets.bin
+src/*.gen.h
+miyoo/app/werewolf
+miyoo/*.zip
+.wrangler/
+node_modules/
+__pycache__/
+.DS_Store

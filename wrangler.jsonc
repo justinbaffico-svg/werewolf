@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers static hosting. No server code, database or secrets.
+  "name": "werewolf",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "werewolf.baffico.me", "custom_domain": true }],
+  "assets": { "directory": "./dist" }
+}

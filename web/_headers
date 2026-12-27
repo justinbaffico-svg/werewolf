@@ -1,0 +1,28 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'self' https://baffico.me https://*.baffico.me
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/main.js
+  Cache-Control: no-cache
+/style.css
+  Cache-Control: no-cache
+/audio-worklet.js
+  Cache-Control: no-cache
+/game.wasm
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+/icon-192.png
+  Cache-Control: public, max-age=604800
+/icon-512.png
+  Cache-Control: public, max-age=604800
+/social.jpg
+  Cache-Control: public, max-age=604800

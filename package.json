@@ -1,0 +1,12 @@
+{
+  "name": "werewolf-wintermere",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "./build.sh",
+    "start": "python3 -m http.server 8080 --directory dist",
+    "test": "./build.sh test && build/ww_test regress && build/ww_test play 1 && build/ww_test boss 0 12 && build/ww_test boss 1 12 && build/ww_test boss 2 12 && build/ww_test boss 3 12",
+    "deploy": "STRICT=1 ./build.sh web && npx wrangler@4 deploy"
+  }
+}
